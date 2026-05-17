@@ -18,6 +18,11 @@ build/
 *.db-journal
 pranav-clicks.db
 
+# Large media files (host on YouTube/Vimeo instead)
+public/portfolio/*.mp4
+public/portfolio/*.mov
+public/uploads/*
+
 # Environment
 .env
 .env.local
