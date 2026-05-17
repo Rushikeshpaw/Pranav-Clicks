@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.qrCode {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  background: var(--color-white);
+  padding: var(--space-md);
+}
+
+.loading {
+  padding: var(--space-xl);
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  text-align: center;
+}

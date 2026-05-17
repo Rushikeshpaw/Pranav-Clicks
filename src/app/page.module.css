@@ -1,0 +1,257 @@
+.section {
+  padding: var(--space-4xl) 0;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.sectionHeader h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+.sectionHeader p {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+}
+
+/* Video Grid */
+.videoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.videoCard {
+  background: var(--color-secondary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
+  animation: fadeIn 0.6s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.videoCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.videoCard a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.thumbnail {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--color-text-primary);
+}
+
+.videoPreview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+  transition: var(--transition-base);
+}
+
+.videoCard:hover .videoPreview {
+  opacity: 1;
+}
+
+.playOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.playOverlay span {
+  width: 50px;
+  height: 50px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  font-size: 1.2rem;
+}
+
+.videoCard h4 {
+  padding: var(--space-md);
+  font-size: 1rem;
+  color: var(--color-text-primary);
+}
+
+/* Services Grid */
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.serviceCard {
+  background: var(--color-secondary);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: var(--transition-base);
+}
+
+.serviceCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.serviceIcon {
+  display: inline-block;
+  font-size: 3rem;
+  margin-bottom: var(--space-lg);
+}
+
+.serviceCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-md);
+}
+
+.serviceCard p {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* View All Link */
+.viewAll {
+  text-align: center;
+  margin-top: var(--space-2xl);
+}
+
+.viewAllLink {
+  display: inline-block;
+  padding: var(--space-md) var(--space-xl);
+  color: var(--color-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-accent);
+  transition: var(--transition-base);
+}
+
+.viewAllLink:hover {
+  color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+/* CTA Section */
+.ctaSection {
+  background: linear-gradient(135deg, var(--color-accent-light) 0%, var(--color-accent) 100%);
+  padding: var(--space-4xl) 0;
+  text-align: center;
+}
+
+.ctaSection h2 {
+  font-size: 2.5rem;
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.ctaSection p {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: var(--space-2xl);
+}
+
+.ctaButtons {
+  display: flex;
+  gap: var(--space-lg);
+  justify-content: center;
+}
+
+.primaryButton {
+  display: inline-block;
+  padding: var(--space-md) var(--space-2xl);
+  background: var(--color-white);
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-base);
+}
+
+.primaryButton:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  color: var(--color-accent);
+}
+
+.secondaryButton {
+  display: inline-block;
+  padding: var(--space-md) var(--space-2xl);
+  background: transparent;
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: 2px solid var(--color-white);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-base);
+}
+
+.secondaryButton:hover {
+  background: var(--color-white);
+  color: var(--color-accent);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .videoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .videoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sectionHeader h2 {
+    font-size: 2rem;
+  }
+
+  .ctaSection h2 {
+    font-size: 2rem;
+  }
+}

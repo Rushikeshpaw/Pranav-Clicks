@@ -1,0 +1,162 @@
+.page {
+  padding: calc(80px + var(--space-3xl)) 0 var(--space-4xl);
+  min-height: 100vh;
+  background: var(--color-primary);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.header p {
+  font-size: 1.25rem;
+  color: var(--color-text-secondary);
+}
+
+.section {
+  margin-bottom: var(--space-4xl);
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: var(--space-lg);
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-2xl);
+}
+
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.addOnsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.addOnCard {
+  background: var(--color-secondary);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition-base);
+}
+
+.addOnCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.addOnCard h4 {
+  font-size: 1rem;
+}
+
+.addOnPrice {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.ctaSection {
+  background: linear-gradient(135deg, var(--color-accent-light) 0%, var(--color-accent) 100%);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  margin-bottom: var(--space-4xl);
+}
+
+.ctaSection h2 {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.ctaSection p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: var(--space-xl);
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: var(--space-md) var(--space-2xl);
+  background: var(--color-white);
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-base);
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  color: var(--color-accent);
+}
+
+.faqGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+}
+
+.faqCard {
+  background: var(--color-secondary);
+  padding: var(--space-xl);
+  border-radius: var(--radius-md);
+}
+
+.faqCard h4 {
+  margin-bottom: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+.faqCard p {
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .packagesGrid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .addOnsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .header h1 {
+    font-size: 2.25rem;
+  }
+
+  .addOnsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .faqGrid {
+    grid-template-columns: 1fr;
+  }
+}

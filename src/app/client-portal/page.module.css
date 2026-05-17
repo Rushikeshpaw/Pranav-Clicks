@@ -1,0 +1,226 @@
+.page {
+  padding: calc(80px + var(--space-3xl)) 0 var(--space-4xl);
+  min-height: 100vh;
+  background: var(--color-primary);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.loginCard {
+  max-width: 450px;
+  margin: 0 auto;
+  background: var(--color-secondary);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.loginCard h1 {
+  font-size: 2rem;
+  margin-bottom: var(--space-md);
+}
+
+.loginCard > p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-xl);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-md);
+  background: var(--color-white);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  font-size: 1.1rem;
+  text-align: center;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.button {
+  width: 100%;
+  padding: var(--space-md);
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.button:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error {
+  background: var(--color-pastel-pink);
+  color: var(--color-error);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.hint {
+  margin-top: var(--space-xl);
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.hint a {
+  color: var(--color-accent);
+}
+
+/* Logged in state */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.logoutButton {
+  padding: var(--space-sm) var(--space-lg);
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: 2px solid var(--color-text-secondary);
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  transition: var(--transition-base);
+}
+
+.logoutButton:hover {
+  background: var(--color-error);
+  border-color: var(--color-error);
+  color: var(--color-white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.card {
+  background: var(--color-secondary);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid rgba(201, 168, 124, 0.2);
+}
+
+.card > p {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-lg);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+}
+
+.label {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
+.value {
+  font-weight: 500;
+}
+
+.qrSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.qrHint {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+}
+
+.empty {
+  color: var(--color-text-light);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+.uploadList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.uploadItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+}
+
+.fileName {
+  flex: 1;
+  font-weight: 500;
+}
+
+.uploadDate {
+  color: var(--color-text-light);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    gap: var(--space-md);
+    text-align: center;
+  }
+
+  .loginCard {
+    padding: var(--space-xl);
+  }
+}

@@ -1,0 +1,164 @@
+.footer {
+  background: var(--color-text-primary);
+  color: var(--color-white);
+  padding: var(--space-4xl) 0 var(--space-xl);
+  margin-top: var(--space-4xl);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: var(--space-2xl);
+}
+
+.brand {
+  max-width: 300px;
+}
+
+.logoWrapper {
+  margin-bottom: var(--space-md);
+}
+
+.logoImage {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.tagline {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--color-accent);
+  margin-bottom: var(--space-md);
+}
+
+.description {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  line-height: 1.7;
+  margin-bottom: var(--space-lg);
+}
+
+.followButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-lg);
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: var(--transition-base);
+}
+
+.followButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(224, 104, 60, 0.4);
+  color: var(--color-white);
+}
+
+.links h4,
+.contact h4 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-accent-light);
+  margin-bottom: var(--space-lg);
+}
+
+.links nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.links a {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  transition: var(--transition-base);
+}
+
+.links a:hover {
+  color: var(--color-accent-light);
+}
+
+.contactItem {
+  display: block;
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-sm);
+  transition: var(--transition-base);
+}
+
+.contactItem:hover {
+  color: var(--color-accent-light);
+}
+
+.bottom {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+.bottomLinks {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.bottomLinks a {
+  color: var(--color-text-light);
+  transition: var(--transition-base);
+}
+
+.bottomLinks a:hover {
+  color: var(--color-accent-light);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .brand {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand {
+    grid-column: span 1;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .links,
+  .contact {
+    text-align: center;
+  }
+
+  .followButton {
+    display: flex;
+    justify-content: center;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: var(--space-md);
+    text-align: center;
+  }
+}

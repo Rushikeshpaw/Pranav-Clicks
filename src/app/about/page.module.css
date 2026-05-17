@@ -1,0 +1,233 @@
+.page {
+  padding: calc(80px + var(--space-3xl)) 0 var(--space-4xl);
+  min-height: 100vh;
+  background: var(--color-primary);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.header p {
+  font-size: 1.25rem;
+  color: var(--color-text-secondary);
+}
+
+.section {
+  margin-bottom: var(--space-4xl);
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: var(--space-xl);
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-2xl);
+}
+
+/* Story Section */
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.storyContent h2 {
+  text-align: left;
+  margin-bottom: var(--space-lg);
+}
+
+.storyContent p {
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--space-lg);
+}
+
+.storyImage {
+  aspect-ratio: 4/3;
+  background: var(--color-secondary);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagePlaceholder {
+  font-size: 6rem;
+}
+
+/* Creator Section */
+.creatorCard {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3xl);
+  background: var(--color-secondary);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+}
+
+.creatorImage {
+  width: 300px;
+  aspect-ratio: 1;
+  background: var(--color-pastel-lavender);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.creatorInfo h3 {
+  font-size: 2rem;
+  margin-bottom: var(--space-xs);
+}
+
+.creatorTitle {
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-bottom: var(--space-lg);
+}
+
+.creatorInfo > p {
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--space-xl);
+}
+
+.creatorStats {
+  display: flex;
+  gap: var(--space-2xl);
+}
+
+.stat {
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+}
+
+.statLabel {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Values Section */
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.valueCard {
+  background: var(--color-secondary);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: var(--transition-base);
+}
+
+.valueCard:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.valueCard span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.valueCard h3 {
+  margin-bottom: var(--space-md);
+}
+
+.valueCard p {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Equipment Section */
+.equipmentList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.equipmentItem {
+  background: var(--color-secondary);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+.equipmentItem h4 {
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+
+.equipmentItem p {
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .storyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .creatorCard {
+    grid-template-columns: 1fr;
+  }
+
+  .creatorImage {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .equipmentList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .header h1 {
+    font-size: 2.25rem;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .equipmentList {
+    grid-template-columns: 1fr;
+  }
+
+  .creatorStats {
+    justify-content: center;
+  }
+}

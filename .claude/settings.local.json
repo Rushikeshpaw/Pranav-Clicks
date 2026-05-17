@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node scripts/init-db.js)",
+      "Bash(npm run *)",
+      "Bash(cp \"D:\\\\JUST\\\\main.png\" \"C:\\\\Users\\\\sp824\\\\Desktop\\\\Pranav Clicks\\\\public\\\\assets\\\\logo.png\")",
+      "Bash(cp \"D:/JUST/main.png\" \"C:/Users/sp824/Desktop/Pranav Clicks/public/assets/logo.png\")",
+      "Bash(cp -r \"D:/JUST/PANNA PORT/\"* \"C:/Users/sp824/Desktop/Pranav Clicks/public/portfolio/\")",
+      "Bash(cp -r \"D:\\\\JUST\\\\PANNA PORT\\\\*\" \"C:\\\\Users\\\\sp824\\\\Desktop\\\\Pranav Clicks\\\\public\\\\portfolio\\\\\")",
+      "Read(//d/JUST/**)",
+      "Read(//d/JUST//**)",
+      "Bash(dir \"D:\\\\JUST\")"
+    ]
+  }
+}
